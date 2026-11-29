@@ -1,0 +1,272 @@
+{
+  "total_featured_projects": 12,
+  "projects": [
+    {
+      "id": "cpu-sheet-metal",
+      "title": "CPU Design Concept in Sheet Metal",
+      "subtitle": "Sheet-Metal Enclosure & Structural CAD Concept",
+      "category": "Mechanical Design | Sheet Metal | CAD",
+      "description": "Conceptual mechanical design of a CPU-related enclosure using sheet-metal design principles in SolidWorks, exploring structural component arrangement, enclosure geometry, ventilation cutouts, mechanical form, and manufacturing-oriented design considerations.",
+      "objectives": [
+        "Transform a conceptual CPU housing into a structured sheet-metal CAD model.",
+        "Explore practical flange bends, vent openings, and internal component layout.",
+        "Align enclosure geometry with sheet-metal fabrication considerations."
+      ],
+      "features": [
+        "Sheet-metal-oriented design concept",
+        "Mechanical enclosure design exploration",
+        "CAD modelling and visualization",
+        "Component arrangement and structural design",
+        "Manufacturing-oriented design considerations"
+      ],
+      "technologies": ["SolidWorks", "Sheet Metal Design", "3D Modelling", "Mechanical Design"],
+      "has_gallery_images": 3,
+      "has_demo_video": true
+    },
+    {
+      "id": "liquid-nitrogen-battery",
+      "title": "Liquid Nitrogen Cooling-Based Battery Monitoring System",
+      "subtitle": "Electronics, Thermal Management & Battery Monitoring",
+      "category": "Electronics | Thermal Management | Battery Monitoring",
+      "description": "Battery monitoring and cooling concept incorporating liquid nitrogen-based cooling concepts and electronic monitoring components. Combines an Arduino controller, electronic sensors, an LCD monitoring interface, control circuitry, cooling fan, and lithium battery cells to study temperature monitoring and cooling-based battery management.",
+      "objectives": [
+        "Explore the relationship between battery thermal monitoring and cooling control.",
+        "Integrate sensor-based temperature readout with an LCD monitoring interface.",
+        "Prototype electronic control circuitry alongside battery cell hardware."
+      ],
+      "features": [
+        "Battery monitoring concept",
+        "Cooling system integration",
+        "Temperature-related monitoring",
+        "Electronic control circuitry",
+        "Sensor-based monitoring",
+        "Hardware prototyping",
+        "LCD-based monitoring interface"
+      ],
+      "technologies": ["Arduino", "Electronic Sensors", "Battery Monitoring", "Cooling System", "Embedded Electronics", "LCD Display", "Hardware Prototyping"],
+      "has_gallery_images": 3,
+      "has_demo_video": false
+    },
+    {
+      "id": "turning-operation",
+      "title": "Turning Operation in Cylindrical Object",
+      "subtitle": "Machining-Oriented 3D Cylindrical Component Modelling",
+      "category": "Manufacturing | CAD | Machining",
+      "description": "Demonstrates mechanical modelling and manufacturing concept of a cylindrical stepped component through a turning operation, exploring cylindrical part geometry, chamfer and fillet features, and the relationship between a 3D CAD model and lathe machining processes.",
+      "objectives": [
+        "Model a stepped cylindrical component suited to lathe turning operations.",
+        "Connect CAD geometry decisions with practical turning and chamfering steps.",
+        "Visualize the machining-oriented part workflow in SolidWorks."
+      ],
+      "features": [
+        "Cylindrical component modelling",
+        "Turning-operation concept",
+        "Machining-oriented geometry",
+        "Manufacturing process visualization",
+        "CAD-based mechanical modelling"
+      ],
+      "technologies": ["SolidWorks", "CNC & Machining Concepts", "Turning Operations", "3D Modelling", "Manufacturing Engineering"],
+      "has_gallery_images": 3,
+      "has_demo_video": true
+    },
+    {
+      "id": "miniature-pot",
+      "title": "Miniature Pot Design",
+      "subtitle": "3D Product Modelling & Geometric Profile Design",
+      "category": "CAD | Product Design | 3D Modelling",
+      "description": "CAD design and modelling of a miniature pot, developing a compact product form with handle and spout geometry through 3D SolidWorks modelling techniques, proportion refinement, and surface visualization.",
+      "objectives": [
+        "Develop a balanced miniature pot profile with clean proportions.",
+        "Combine revolved vessel geometry with handle and spout features.",
+        "Present the completed product concept through 3D CAD visualization."
+      ],
+      "features": [
+        "3D product modelling",
+        "Geometric design",
+        "Shape and proportion development",
+        "Product visualization",
+        "CAD design"
+      ],
+      "technologies": ["SolidWorks", "3D Modelling", "Product Design", "Mechanical Design"],
+      "has_gallery_images": 3,
+      "has_demo_video": true
+    },
+    {
+      "id": "dust-removal-staircase",
+      "title": "Dust Removable Mat Attached Fabric and Nylon in Staircase",
+      "subtitle": "Staircase Material-Integration Product Concept",
+      "category": "Innovation | Product Design | Mechanical Concept",
+      "description": "Innovative dust-removal concept modeled in SolidWorks involving fabric and nylon-based material attached to a staircase structure to assist dust removal from tread surfaces while exploring material selection, mechanical mounting, and practical usability.",
+      "objectives": [
+        "Explore a practical staircase-mounted dust-removal material arrangement.",
+        "Evaluate fabric and nylon material integration for staircase tread surfaces.",
+        "Visualize the staircase assembly and mat attachment concept in 3D CAD."
+      ],
+      "features": [
+        "Innovative dust-removal concept",
+        "Fabric- and nylon-based material integration",
+        "Staircase-related application",
+        "Practical product design exploration",
+        "Mechanical arrangement and concept development"
+      ],
+      "technologies": ["SolidWorks", "Mechanical Design", "Material Selection", "Product Design", "Design Thinking", "Prototype Development"],
+      "has_gallery_images": 3,
+      "has_demo_video": true
+    },
+    {
+      "id": "automated-grass-cutter",
+      "title": "Automated Grass Cutter",
+      "subtitle": "Hardware-Based Motorized Grass Cutting Prototype",
+      "category": "Robotics | Automation | Embedded Systems",
+      "description": "Conceptual development and hardware build of an automated grass-cutting prototype incorporating a wheeled chassis, a 775 DC motor driving the cutting mechanism, Arduino control electronics, relay switching, LCD readout, and a multi-cell battery pack.",
+      "objectives": [
+        "Integrate a motor-driven cutting mechanism onto a wheeled mechanical frame.",
+        "Connect Arduino control electronics, relay switching, and battery power.",
+        "Explore automated grass-cutting hardware assembly and wiring."
+      ],
+      "features": [
+        "Automated grass-cutting concept",
+        "Mechanical system integration",
+        "Motor-driven mechanism (775 DC motor)",
+        "Automation-oriented design",
+        "Hardware-based project development"
+      ],
+      "technologies": ["Arduino", "DC Motors", "Relay Module", "Mechanical Design", "Automation", "Electronics"],
+      "has_gallery_images": 3,
+      "has_demo_video": false
+    },
+    {
+      "id": "smartwatch",
+      "title": "Smartwatch CAD Design",
+      "subtitle": "3D Wearable-Device CAD & Technical Drawing",
+      "category": "CAD | Product Design | 3D Modelling",
+      "description": "Mechanical CAD design and engineering drawing of a smartwatch concept focusing on the outer casing, strap profile, rotary crown, side button arrangement, component dimensions, and compact wearable product appearance.",
+      "objectives": [
+        "Design a compact wearable enclosure with crown, button, and strap interfaces.",
+        "Produce both 3D CAD geometry and dimensioned technical drawing views.",
+        "Refine outer ergonomics and structural packaging for a smartwatch concept."
+      ],
+      "features": [
+        "Smartwatch concept design",
+        "3D CAD modelling",
+        "Wearable-device design",
+        "Structural modelling",
+        "Product visualization"
+      ],
+      "technologies": ["SolidWorks", "3D Modelling", "Product Design", "Mechanical Design"],
+      "has_gallery_images": 3,
+      "has_demo_video": false
+    },
+    {
+      "id": "surface-grinding-machine",
+      "title": "Surface Grinding Machine",
+      "subtitle": "Mechanical Frame, Motor & Belt-Drive Fabrication",
+      "category": "Manufacturing | Fabrication | Mechanical Engineering",
+      "description": "Surface grinding machine prototype and mechanical assembly combining a welded steel support frame, rotary work/grinding plate, spindle shaft, pulley-and-belt transmission, and motor integration to demonstrate surface grinding and precision machining principles.",
+      "objectives": [
+        "Fabricate a rigid steel frame supporting rotary plate and spindle hardware.",
+        "Integrate motor drive and pulley-belt power transmission.",
+        "Demonstrate core mechanical components of a surface grinding setup."
+      ],
+      "features": [
+        "Surface grinding process",
+        "Machine structure exploration",
+        "Manufacturing concepts",
+        "Mechanical components",
+        "Precision machining concepts"
+      ],
+      "technologies": ["Manufacturing Engineering", "Machine Tools", "Fabrication", "Mechanical Engineering"],
+      "has_gallery_images": 3,
+      "has_demo_video": false
+    },
+    {
+      "id": "cam-simulation",
+      "title": "CAM Simulation",
+      "subtitle": "Machining Toolpath & Milling Simulation",
+      "category": "CAD | CAM | Manufacturing Simulation",
+      "description": "Demonstrates Computer-Aided Manufacturing simulation in SolidWorks CAM, visualizing pocket and contour milling operations, end-mill toolpath generation, material removal, and digital manufacturing workflow from CAD model to machining simulation.",
+      "objectives": [
+        "Link 3D CAD geometry directly to SolidWorks CAM machining operations.",
+        "Generate and simulate rough-milling toolpaths across pockets and profiles.",
+        "Verify material removal sequences digitally before physical machining."
+      ],
+      "features": [
+        "CAM simulation",
+        "Manufacturing simulation",
+        "Toolpath visualization",
+        "Machining-oriented modelling",
+        "Digital manufacturing workflow"
+      ],
+      "technologies": ["SolidWorks", "SolidWorks CAM", "Manufacturing Simulation", "Toolpath Development", "Mechanical Engineering"],
+      "has_gallery_images": 3,
+      "has_demo_video": true
+    },
+    {
+      "id": "railway-controller",
+      "title": "Railway Automated Controller and Checker",
+      "subtitle": "Railway Bogie Assembly & Automation Concept",
+      "category": "Automation | Mechanical Engineering | Innovation",
+      "description": "Railway-related automated controller and checking concept modeled alongside a locomotive bogie assembly in SolidWorks, investigating integrated control and checking mechanisms for railway monitoring and mechanical system integration.",
+      "objectives": [
+        "Explore an automated controller and checking concept for railway systems.",
+        "Model and visualize the locomotive bogie and enclosure assembly in SolidWorks.",
+        "Demonstrate conceptual integration of mechanical and control elements."
+      ],
+      "features": [
+        "Railway-related automation concept",
+        "Controller and checking concept",
+        "Engineering problem-solving",
+        "System integration",
+        "Automation-oriented design"
+      ],
+      "technologies": ["SolidWorks", "Automation", "Mechanical Engineering", "Embedded Systems", "Hardware Prototyping"],
+      "has_gallery_images": 3,
+      "has_demo_video": true
+    },
+    {
+      "id": "gas-conversion-concept",
+      "title": "Napkin Flammable Gas Convert to Natural Water",
+      "subtitle": "Conceptual Resource-Conversion Engineering Model",
+      "category": "Innovation | Environmental Concept | Engineering",
+      "description": "Experimental engineering concept exploring conversion or treatment of a flammable gas-related process into a water-related output, illustrated through a multi-stage chamber and piping CAD layout.",
+      "objectives": [
+        "Explore an environmental concept linking waste-gas treatment and water output.",
+        "Visualize multi-stage chamber and inline piping routing in CAD.",
+        "Document the experimental concept faithfully for prototype exploration."
+      ],
+      "features": [
+        "Innovative engineering concept",
+        "Resource conversion exploration",
+        "Environmental-oriented design",
+        "Prototype development",
+        "Engineering problem-solving"
+      ],
+      "technologies": ["Mechanical Engineering", "Prototype Development", "Engineering Design", "Experimental Concept Development"],
+      "has_gallery_images": 3,
+      "has_demo_video": false
+    },
+    {
+      "id": "underwater-body",
+      "title": "Underwater Body Design",
+      "subtitle": "3D CAD Hull & Structural Body Modelling",
+      "category": "CAD | Mechanical Design | Product Design",
+      "description": "3D SolidWorks CAD modelling of an underwater body structure exploring faceted hull geometry, side and central ducted channel openings, structural form, and surface visualization for an underwater mechanical vehicle concept.",
+      "objectives": [
+        "Develop a 3D underwater body geometry with side and central duct channels.",
+        "Explore structural form, symmetry, and surface transitions in SolidWorks.",
+        "Visualize and demonstrate the underwater body design via CAD renders and demo."
+      ],
+      "features": [
+        "Underwater body concept",
+        "3D CAD modelling",
+        "Structural design exploration",
+        "Geometry development",
+        "Product visualization",
+        "Mechanical design"
+      ],
+      "technologies": ["SolidWorks", "3D Modelling", "Mechanical Design", "CAD Visualization"],
+      "has_gallery_images": 3,
+      "has_demo_video": true
+    }
+  ]
+}

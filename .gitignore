@@ -1,0 +1,30 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+vite.config.ts.timestamp-*
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment Variables & Secrets (never commit real API keys)
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Optional Raw PDFs (extracted Markdown lives under backend/knowledge/)
+backend/pdfs/*.pdf
+
+# IDE, OS & Temporary Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+temp/

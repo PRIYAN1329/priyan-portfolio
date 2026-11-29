@@ -1,0 +1,133 @@
+{
+  "total_certifications": 11,
+  "certifications": [
+    {
+      "id": 1,
+      "title": "Paper Presentation – CARE TECH FEST 25",
+      "organization": "CARE College of Engineering, Trichy",
+      "category": "Technical Achievement / Paper Presentation",
+      "date": "16 October 2025",
+      "highlights": [
+        "Secured I Prize in Paper Presentation at CARE TECH FEST '25 National Level Technical Symposium"
+      ],
+      "skills": ["Technical Paper Presentation", "Engineering Communication", "Technical Documentation"]
+    },
+    {
+      "id": 2,
+      "title": "Innovistra – CARE TECH FEST 25",
+      "organization": "CARE College of Engineering, Trichy",
+      "category": "Technical Symposium Participation",
+      "date": "16 October 2025",
+      "highlights": [
+        "Participated in Innovistra during CARE TECH FEST '25 National Level Technical Symposium"
+      ],
+      "skills": ["Technical Symposium Participation", "Innovation & Ideation"]
+    },
+    {
+      "id": 3,
+      "title": "Hydrogen Generation – Tech Marathon 2K24",
+      "organization": "K. Ramakrishnan College of Technology, Tiruchirappalli",
+      "category": "Technical Project / Symposium",
+      "date": "04 September 2024",
+      "highlights": [
+        "Won II Prize for the project 'Hydrogen Generation' in TECH MARATHON – 2K24"
+      ],
+      "skills": ["Hydrogen Generation Concept", "Project Presentation", "Technical Demonstration"]
+    },
+    {
+      "id": 4,
+      "title": "Diploma in Advanced Computer Programming",
+      "organization": "Soft & Soft Computers I.T. Education",
+      "category": "Professional Technical Certification",
+      "date": "Jan 2025 – Jun 2025",
+      "highlights": [
+        "Six-month Diploma covering C, C++, Java, Python, and MySQL",
+        "Reg. No. 24357 · C.No. 6596 (ISO 9001:2015 & ISO 29990:2010 certified institution)"
+      ],
+      "skills": ["C", "C++", "Java", "Python", "MySQL"]
+    },
+    {
+      "id": 5,
+      "title": "OG TECH 2K24 – National Level Technical Symposium",
+      "organization": "M.A.M. College of Engineering, Tiruchirappalli",
+      "category": "Technical Symposium Participation",
+      "date": "18 October 2024",
+      "highlights": [
+        "Participated in National Level Technical Symposium OG TECH 2K24 organized by Department of IT"
+      ],
+      "skills": ["Inter-Collegiate Participation", "Technical Event Engagement"]
+    },
+    {
+      "id": 6,
+      "title": "Internship – Jagannathan Engineering Works",
+      "organization": "Jagannathan Engineering Works, Vengur, Trichy",
+      "category": "Internship / Industry Experience",
+      "date": "15 June 2026 – 30 June 2026",
+      "highlights": [
+        "Completed industrial internship as a 3rd Year Mechanical Engineering student",
+        "ISO 9001:2015 certified VTL, Horizontal and Floor Boring Machine BHEL, NTPC & IBR approved firm",
+        "Ref No: JEW / HR / IC / 2026-2027 / 003"
+      ],
+      "skills": ["Industrial Mechanical Exposure", "Shop-Floor Engineering Practices", "Heavy Machining Environment"]
+    },
+    {
+      "id": 7,
+      "title": "Bug Raid Champion",
+      "organization": "Code Galatta at Cogtis Technologies Pvt Ltd",
+      "category": "Competition Achievement",
+      "date": "22 November 2026",
+      "highlights": [
+        "Challenge Completion Certificate (Certificate No. 032160)"
+      ],
+      "skills": ["Debugging & Error Identification", "Logical Reasoning", "Analytical Problem Solving"]
+    },
+    {
+      "id": 8,
+      "title": "Programming in Java – NPTEL Elite",
+      "organization": "NPTEL / SWAYAM / IIT Kharagpur",
+      "category": "Academic Certification",
+      "date": "Jul – Oct 2025",
+      "highlights": [
+        "12-week NPTEL Online Certification with Elite status — Consolidated Score: 83% (23.66/25 assignments, 59.75/75 proctored exam)",
+        "Roll No: NPTEL25CS110S470500577"
+      ],
+      "skills": ["Java Programming", "Object-Oriented Programming", "Classes & Objects", "Structured Software Development"]
+    },
+    {
+      "id": 9,
+      "title": "Mechanical Design & Simulation (SolidWorks 2024 & GD & T)",
+      "organization": "CADPOINT Authorized Training Centre, Nagapattinam",
+      "category": "Technical Software Certification",
+      "date": "06 September 2026",
+      "highlights": [
+        "Certificate of Excellence in Certificate Course in Mechanical Designing",
+        "Specialized in SolidWorks 2024 and GD & T · Reg. No: CADS17052632897"
+      ],
+      "skills": ["SolidWorks 2024", "GD & T (Geometric Dimensioning & Tolerancing)", "Parametric 3D CAD Modelling"]
+    },
+    {
+      "id": 10,
+      "title": "Mechanical Analysis & Simulation (Ansys V18.2)",
+      "organization": "CADPOINT Authorized Training Centre, Nagapattinam",
+      "category": "Technical Software Certification",
+      "date": "06 September 2026",
+      "highlights": [
+        "Certificate of Excellence in Certificate Course in Mechanical Analysis & Simulations",
+        "Specialized in Ansys V18.2 · Reg. No: CADS17052632898"
+      ],
+      "skills": ["Ansys V18.2", "Mechanical Analysis & Simulation", "CAE Workflow Fundamentals"]
+    },
+    {
+      "id": 11,
+      "title": "Advanced AutoCAD 2024 – 2D & 3D",
+      "organization": "CADPOINT Authorized Training Centre, Nagapattinam",
+      "category": "Technical Software Certification",
+      "date": "06 September 2026",
+      "highlights": [
+        "Certificate of Excellence in Certificate Course in Mechanical CAD",
+        "Specialized in Autodesk AutoCAD 2024 (2D & 3D) · Reg. No: CADS17052632896"
+      ],
+      "skills": ["Autodesk AutoCAD 2024", "2D Drafting", "Technical Drawing", "3D CAD Modelling"]
+    }
+  ]
+}

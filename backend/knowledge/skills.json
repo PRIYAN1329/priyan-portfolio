@@ -1,0 +1,51 @@
+{
+  "skill_cards": [
+    {
+      "name": "SolidWorks",
+      "category": "3D CAD Modelling · CAM Simulation",
+      "level": "Advanced"
+    },
+    {
+      "name": "3D CAD Modelling",
+      "category": "CAD Design · Turning & Contour Parts",
+      "level": "Advanced"
+    },
+    {
+      "name": "Mechanical Component Design",
+      "category": "Product Design · Structural Geometry",
+      "level": "Advanced"
+    },
+    {
+      "name": "Technical Drawing",
+      "category": "Engineering Design · CAD Drafting",
+      "level": "Proficient"
+    },
+    {
+      "name": "Mechanical Fabrication",
+      "category": "Pneumatic Systems · Machine Builds",
+      "level": "Proficient"
+    },
+    {
+      "name": "Arduino & Patent Documentation",
+      "category": "ESP32 · Patent Drafting & Journals",
+      "level": "Proficient"
+    }
+  ],
+  "technologies_and_tools": [
+    "SolidWorks",
+    "Autodesk AutoCAD 2024 (2D & 3D)",
+    "SolidWorks CAM",
+    "Ansys V18.2 (Mechanical Analysis & Simulation)",
+    "GD & T (Geometric Dimensioning & Tolerancing)",
+    "3D Modelling",
+    "Mechanical Design",
+    "Product Design",
+    "Technical Drawing",
+    "Arduino",
+    "ESP32",
+    "Electronics & Embedded Systems",
+    "Pneumatic Systems",
+    "Mechanical Fabrication",
+    "Programming Languages from Diploma/NPTEL: C, C++, Java (NPTEL Elite 83%), Python, MySQL"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "profile": {
+    "name": "Priyan A",
+    "role": "Mechanical Engineering Student | CAD Designer | CAD Instructor",
+    "eyebrow": "Mechanical Engineering · CAD Design · CAD Instruction",
+    "headline": "CONVERTING ENGINEERING IDEAS INTO PRACTICAL CAD DESIGNS",
+    "tagline": "I convert engineering ideas into practical 3D CAD models, mechanical prototypes, journal papers, and patent documentation.",
+    "bio_paragraphs": [
+      "Priyan A is a Mechanical Engineering student, CAD designer, and CAD instructor with hands-on experience in mechanical design, 3D modelling, engineering projects, CAD software, and product development, complemented by a Diploma in Advanced Computer Programming.",
+      "He builds mechanical components, fabrication-oriented prototypes, and embedded engineering systems spanning SolidWorks CAD and CAM simulation, turning, drilling, boring, contour and cylindrical modelling, miniature pot and circular housing designs, surface grinding machines, automated grass cutters, liquid nitrogen battery cooling and monitoring concepts, pneumatic automatic braking, and hardware prototypes.",
+      "Alongside engineering project development and journal paper preparation, he works on patent drafting and technical documentation with seven published Indian Patent Office (IPO) patent application publications."
+    ],
+    "primary_focus": [
+      "Mechanical CAD Design and 3D Modelling",
+      "Engineering Project Development and Fabrication",
+      "Patent Drafting, Design and Technical Documentation"
+    ],
+    "portfolio_highlights": {
+      "engineering_projects": "16+ engineering projects (12 detailed portfolio case studies featured on site)",
+      "patent_application_publications": 7,
+      "technologies_and_tools": "10+ engineering technologies and software tools",
+      "verified_certificates": 11
+    },
+    "availability": {
+      "open_to_new_projects": true,
+      "contact_email": "apriyanpriyan341@gmail.com",
+      "whatsapp_number": "+91 93453 06154",
+      "social_links": {
+        "github": "https://github.com/PRIYAN1329",
+        "linkedin": "https://www.linkedin.com/in/priyan-a-87aa563ab/",
+        "instagram": "https://www.instagram.com/instantinnovations.tech/"
+      }
+    }
+  },
+  "live_sessions": {
+    "title": "Online Live Sessions & Training",
+    "overview": "Priyan offers online live sessions covering practical CAD training, technical demonstrations, mechanical engineering concepts, project guidance, patent drafting workflows, and skill development.",
+    "available_topics": [
+      "SolidWorks",
+      "AutoCAD",
+      "CAD Design",
+      "Mechanical Design",
+      "Technical Drawing",
+      "CAM Simulation",
+      "Engineering Projects",
+      "Patent Drafting and Documentation",
+      "Project Development",
+      "Career and Skill Guidance"
+    ],
+    "session_types": [
+      "Free Demo Session",
+      "Individual Training",
+      "Group Training",
+      "Project Guidance",
+      "Technical Consultation",
+      "Career / Skill Guidance"
+    ],
+    "supported_backgrounds": [
+      "School Student",
+      "Diploma Student",
+      "Undergraduate Student",
+      "Postgraduate Student",
+      "Working Professional",
+      "Faculty / Educator"
+    ],
+    "skill_levels": [
+      "Beginner",
+      "Intermediate",
+      "Advanced",
+      "No Previous Experience"
+    ],
+    "how_to_register": "Visitors can register directly on the website using the 'BOOK A LIVE SESSION' button in the Hero section, 'LIVE SESSIONS' in the Navigation Bar, or 'REGISTER FOR A LIVE SESSION' at the bottom of the Services section. Submitting the registration form prepares a structured WhatsApp request so scheduling can be confirmed directly with Priyan."
+  }
+}

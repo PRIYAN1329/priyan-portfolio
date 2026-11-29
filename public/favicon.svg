@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="crimsonGlow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.32" />
+      <stop offset="65%" stop-color="#7f1d1d" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#07070a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gearFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff334b" />
+      <stop offset="55%" stop-color="#dc2626" />
+      <stop offset="100%" stop-color="#8b1118" />
+    </linearGradient>
+  </defs>
+
+  <!-- Dark obsidian portfolio squircle badge -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#07070a" />
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#crimsonGlow)" />
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="#991b1b" stroke-opacity="0.7" stroke-width="1.5" />
+
+  <!-- Minimal 8-tooth precision mechanical gear ring centered at (32, 32) -->
+  <polygon
+    points="27.75,7.87 36.25,7.87 36.97,13.45 41.60,15.37 46.06,11.96 52.04,17.94 48.63,22.40 50.55,27.03 56.13,27.75 56.13,36.25 50.55,36.97 48.63,41.60 52.04,46.06 46.06,52.04 41.60,48.63 36.97,50.55 36.25,56.13 27.75,56.13 27.03,50.55 22.40,48.63 17.94,52.04 11.96,46.06 15.37,41.60 13.45,36.97 7.87,36.25 7.87,27.75 13.45,27.03 15.37,22.40 11.96,17.94 17.94,11.96 22.40,15.37 27.03,13.45"
+    fill="url(#gearFill)"
+  />
+
+  <!-- Inner CAD ring cavity cleanly separating gear teeth from the 'P' monogram -->
+  <circle cx="32" cy="32" r="16.5" fill="#07070a" />
+  <circle cx="32" cy="32" r="15.7" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Bold geometric 'P' monogram centered cleanly inside cavity -->
+  <path
+    d="M24.2 42V22h9.6c4.1 0 6.5 2.7 6.5 6.4s-2.4 6.4-6.5 6.4h-4.8V42h-4.8zm4.8-11.2h4.2c1.6 0 2.5-.95 2.5-2.4s-.9-2.4-2.5-2.4H29v4.8z"
+    fill="#ffffff"
+  />
+
+  <!-- Crimson engineering dot matching 'P.' brand mark -->
+  <circle cx="39.2" cy="39.8" r="2.6" fill="#ff2a3b" />
+</svg>
