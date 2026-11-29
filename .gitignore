@@ -20,7 +20,8 @@ env/
 # Optional Raw PDFs (extracted Markdown lives under backend/knowledge/)
 backend/pdfs/*.pdf
 
-# IDE, OS & Temporary Files
+# IDE, OS, Vercel CLI & Temporary Files
+.vercel/
 .vscode/
 .idea/
 .DS_Store

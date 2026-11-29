@@ -49,8 +49,24 @@ def _get_allowed_origins() -> list[str]:
         "ALLOWED_ORIGINS",
         "http://localhost:5173,http://127.0.0.1:5173,http://localhost:5174,http://127.0.0.1:5174",
     )
-    origins = [o.strip() for o in raw.split(",") if o.strip()]
-    return origins or ["http://localhost:5173", "http://localhost:5174"]
+    origins = [o.strip().rstrip("/") for o in raw.split(",") if o.strip()]
+    if not origins:
+        origins = ["http://localhost:5173", "http://localhost:5174"]
+
+    for env_key in ("VERCEL_URL", "VERCEL_BRANCH_URL", "VERCEL_PROJECT_PRODUCTION_URL"):
+        host = os.getenv(env_key, "").strip().removeprefix("https://").removeprefix("http://").rstrip("/")
+        if host:
+            origin = f"https://{host}"
+            if origin not in origins:
+                origins.append(origin)
+    return origins
+
+
+def _get_client_ip(request: Request) -> str:
+    forwarded_for = request.headers.get("x-forwarded-for", "").split(",")[0].strip()
+    if forwarded_for:
+        return forwarded_for
+    return request.client.host if request.client else "unknown"
 
 
 @asynccontextmanager
@@ -145,7 +161,7 @@ def health_check() -> dict[str, object]:
 
 @app.post("/api/chat", response_model=ChatResponse)
 async def chat_endpoint(payload: ChatRequest, request: Request) -> ChatResponse:
-    client_host = request.client.host if request.client else "unknown"
+    client_host = _get_client_ip(request)
     _enforce_rate_limit(client_host)
 
     history = [ChatTurn(role=item.role, content=item.content) for item in payload.conversation]
